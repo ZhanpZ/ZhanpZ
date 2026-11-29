@@ -4,13 +4,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20ZhanpZ&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Graduate%20CS%20Student%20%40%20UT%20Austin%20%F0%9F%A4%98&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Header" />
 
 <a href="https://github.com/ZhanpZ">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=640&lines=Aspiring+Software+Engineer;Building+self-improving+AI+agents+%F0%9F%A4%96;Agent+harnesses+%C2%B7+evals+%C2%B7+optimization;Python+%7C+TypeScript+%7C+Go+%7C+C%23" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=640&lines=Aspiring+Software+Engineer;Building+self-improving+AI+agents+%F0%9F%A4%96;Agent+harnesses+%C2%B7+evals+%C2%B7+optimization;Python+%7C+TypeScript+%7C+React+%7C+FastAPI+%7C+AWS" alt="Typing SVG" />
 </a>
 
 <p>
   <a href="https://github.com/ZhanpZ?tab=followers"><img src="https://img.shields.io/github/followers/ZhanpZ?label=Followers&style=for-the-badge&color=58a6ff&labelColor=0d1117&logo=github" alt="Followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=ZhanpZ&label=Profile%20Views&color=58a6ff&style=for-the-badge&labelColor=0d1117" alt="Profile views" />
-  <img src="https://img.shields.io/badge/UT%20Austin-Hook%20'em-BF5700?style=for-the-badge&labelColor=0d1117" alt="UT Austin" />
+  <img src="https://img.shields.io/badge/M.S.%20CS-UT%20Austin-BF5700?style=for-the-badge&labelColor=0d1117" alt="UT Austin" />
 </p>
 
 </div>
@@ -25,7 +25,7 @@ class ZhanpZ:
         self.role      = "Graduate CS Student"
         self.school    = "The University of Texas at Austin 🤘"
         self.goal      = "Software Engineer"
-        self.interests = ["AI Agents", "Self-Improving Systems", "LLM Evals", "Full-Stack Dev"]
+        self.interests = ["Agentic Systems", "RAG", "LLM Evals", "Full-Stack Dev"]
         self.currently = "Building agent harnesses that optimize themselves"
 
     def say_hi(self):
@@ -40,19 +40,25 @@ class ZhanpZ:
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,go,cs,java,cpp&perline=7" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,html,css,go&perline=6" alt="Languages" />
 
 **Frameworks & Web**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind,html,css&perline=7" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,django,fastapi,vite&perline=7" alt="Frameworks" />
 
-**AI / Data**
+**AI / ML**
 
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,anaconda,postgres,mongodb&perline=7" alt="AI and Data" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&perline=3" alt="AI and ML" />
 
-**Tools & Platforms**
+**Infrastructure & Databases**
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vscode,vercel,obsidian&perline=8" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,vercel,githubactions,kafka,redis,postgres,mongodb,mysql&perline=10" alt="Infrastructure" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode&perline=5" alt="Tools" />
+
+<sub>Also: LangChain · LangGraph · Hugging Face · Ollama · OpenAI API · Pandas · NumPy · spaCy</sub>
 
 </div>
 
@@ -81,9 +87,9 @@ class ZhanpZ:
 | :-- | :-- | :-- |
 | 🏟️ [**harness-si-arena**](https://github.com/ZhanpZ/harness-si-arena) | Arena comparing agent-harness self-improvement methods on a synthetic banking testbed, with a cost / latency / accuracy dashboard | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
 | 🏭 [**tinyfactory-enterprise**](https://github.com/ZhanpZ/tinyfactory-enterprise) | Self-improving software factory: intent → harness → offline optimization → policy/eval gates → monitoring → improvement proposals | ![Go](https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white&style=flat-square) |
-| 🔁 [**rrsi**](https://github.com/ZhanpZ/rrsi) | Implementation of the RRSI self-improvement method for agent harnesses | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
+| 🔁 [**rrsi**](https://github.com/ZhanpZ/rrsi) | Investigation of Regularized Recursive Self-Improvement (RRSI) for banking agents: harness edits, proposer/evaluator/selector loops, cost-aware acceptance | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
 | 🧪 [**Self-Improvement-Component**](https://github.com/ZhanpZ/Self-Improvement-Component) | Browser component for recording self-improvement experiments | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square) |
-| ✉️ [**cover-letter-agent**](https://github.com/ZhanpZ/cover-letter-agent) | LLM agent that drafts tailored cover letters | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
+| 🧠 [**study-agent**](https://github.com/ZhanpZ/study-agent) | AI study agent that turns LeetCode practice into active learning: teach-back, code evaluation, spaced repetition | ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=flat-square) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white&style=flat-square) |
 | 🌐 [**personal_website_claude**](https://github.com/ZhanpZ/personal_website_claude) | My personal website | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) |
 
 ---
@@ -122,11 +128,8 @@ class ZhanpZ:
 <div align="center">
 
 <a href="https://github.com/ZhanpZ"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<!-- Uncomment and fill in your handles:
-<a href="https://www.linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://YOUR_WEBSITE"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
--->
+<a href="https://www.linkedin.com/in/zhanpingzeng"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://zhanpingzeng.com"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
 
 <br/><br/>
 
